@@ -6,7 +6,7 @@
 
 2. Open your terminal (in Windows, type wsl)
     * `ssh-keygen -t ed25519 -C "your_email@example.com"`
-    * You will be prompted to select file to save this key into (default is ~/.ssh/ed24419). Use the default.
+    * You will be prompted to select file to save this key into (default is ~/.ssh/ed25519). Use the default.
     * You will next be prompted for a passphrase. I recommend just pressing `ENTER` to avoid needing to remember another thing.
 
 3. Open GitHub and navigate to your icon on the top right of the screen then select `Settings`
@@ -19,7 +19,7 @@
     * Key type = Authentication Key
     * Key:
         * In your terminal, go to your home directory (in windows powershell: `wsl ~`)
-        * type in the command `cat /.ssh/id_ed215519.pub`
+        * type in the command `cat /.ssh/id_ed25519.pub`
         * Copy the output and paste in the `Key` field on GitHub
 
 7. Click `Add SSH key`
