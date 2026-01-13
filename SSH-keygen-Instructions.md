@@ -19,7 +19,7 @@
     * Key type = Authentication Key
     * Key:
         * In your terminal, go to your home directory (in windows powershell: `wsl ~`)
-        * type in the command `cat .ssh/id_ed215510.pub`
+        * type in the command `cat .ssh/id_ed215519.pub`
         * Copy the output and paste in the `Key` field on GitHub
 
 7. Click `Add SSH key`
